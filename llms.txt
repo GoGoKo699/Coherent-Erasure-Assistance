@@ -1,0 +1,13 @@
+# Coherent erasure assistance
+
+An inaccessible record of routes can lower quantum capacity even when the receiver has local erasure flags. Distinguish that early record from the classical message sent by the helper after a joint measurement.
+
+- [Entry and example](README.md) compares three records at loss 3/4 with half a bit per carrier.
+- [Scientific route](science/README.md) connects the arguments.
+- [Exact statement](science/model.md) defines the isometry, residual information in probability, unconditional Bell error and message rate. A conditional mean can fail for general records.
+- [Converse](science/converse.md) gives the subset entropy bound and the coherent sum dimension argument.
+- [Achievability](science/coding.md) covers the binary encoder, sign correction, rank refinement and padded one-shot merging. No preshared entanglement is available.
+- [Finite blocks](science/pairs.md) requires pair counts and strict report slack for the bounded remainder. Do not apply it at the half-bit example.
+- [Sources](references/README.md) distinguishes unlimited reporting, preshared entanglement and sender participation.
+- [Study](learning/README.md) connects one textbook to the [milestone map](learning/milestones.md).
+- [Reproduction](verification/README.md) explains the Python checks and their scope.
