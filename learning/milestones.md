@@ -8,31 +8,31 @@ Section numbers refer to [Wilde, version 8](https://arxiv.org/abs/1106.1445v8). 
 
 ### M01 · Where does an erased qubit go?
 
-Start with [the routing map](../science/model.md#experiment). Use `4.7.6 and Exercise 5.2.6 to distinguish an empty slot from a qubit in the zero state. This makes the paths distinguishable at both outputs.
+Start with [the routing map](../science/model.md#experiment). Use §4.7.6 and Exercise 5.2.6 to distinguish an empty slot from a qubit in the zero state. This makes the paths distinguishable at both outputs.
 
 ### M02 · What can a local observer see?
 
-After M01, trace out one party in the [two-path example](../science/model.md). Explain why orthogonal flags remove cross terms locally even when the joint state is pure. Use `5.2.
+After M01, trace out one party in the [two-path example](../science/model.md). Explain why orthogonal flags remove cross terms locally even when the joint state is pure. Use §5.2.
 
 ### M03 · When is a flag a permanent record?
 
-After M02, follow the extra register in [the extension](../science/model.md#experiment). Use ``5.3–5.4 to explain why copying the total count and copying every position erase different matrix elements.
+After M02, follow the extra register in [the extension](../science/model.md#experiment). Use §§5.3–5.4 to explain why copying the total count and copying every position erase different matrix elements.
 
 ### M04 · Why test a Bell pair?
 
-After M01, use purification in `5.1 to connect [the overlap criterion](../science/model.md#experiment) to preservation of superpositions. Identify the untouched system that prevents a classical imitation of the task.
+After M01, use purification in §5.1 to connect [the overlap criterion](../science/model.md#experiment) to preservation of superpositions. Identify the untouched system that prevents a classical imitation of the task.
 
 ### M05 · What can a support dimension rule out?
 
-After M04, apply `3.8 to a low-rank pure branch. See how a [Schmidt rank bound](../science/converse.md#the-record-bound) survives local operations, mixing and discarded subsystems.
+After M04, apply §3.8 to a low-rank pure branch. See how a [Schmidt rank bound](../science/converse.md#the-record-bound) survives local operations, mixing and discarded subsystems.
 
 ### M06 · Why do complementary entropies appear?
 
-After M02 and M04, use ``3.8 and 11.2 to identify the entropy of a reference plus survivors with that of the missing inputs on each [fixed path](../science/converse.md#the-message-bound).
+After M02 and M04, use §§3.8 and 11.2 to identify the entropy of a reference plus survivors with that of the missing inputs on each [fixed path](../science/converse.md#the-message-bound).
 
 ### M07 · How does a message change coherent information?
 
-After M06, expand the conditional entropies using ``11.4–11.7. Account for the [gain from a classical register](../science/converse.md#the-message-bound) and explain why its alphabet matters.
+After M06, expand the conditional entropies using §§11.4–11.7. Account for the [gain from a classical register](../science/converse.md#the-message-bound) and explain why its alphabet matters.
 
 ### M08 · How do two subsets constrain each other?
 
