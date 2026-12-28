@@ -8,6 +8,7 @@ An inaccessible record of routes can lower quantum capacity even when the receiv
 - [Converse](science/converse.md) gives the subset entropy bound and the coherent sum dimension argument.
 - [Achievability](science/coding.md) covers the binary encoder, sign correction, rank refinement and padded one-shot merging. No preshared entanglement is available.
 - [Finite blocks](science/pairs.md) requires pair counts and strict report slack for the bounded remainder. Do not apply it at the half-bit example.
+- [Correlated Fano blocks](science/fano.md) have classical positions at both outputs and one report bit per block. An eight-block code achieves 7/4, optimal for CSS subspace codes. The general upper bound is 9/5.
 - [Sources](references/README.md) distinguishes unlimited reporting, preshared entanglement and sender participation.
-- [Study](learning/README.md) connects one textbook to the [milestone map](learning/milestones.md).
+- [Study](learning/README.md) connects the two study routes to the [milestone map](learning/milestones.md).
 - [Reproduction](verification/README.md) explains the Python checks and their scope.

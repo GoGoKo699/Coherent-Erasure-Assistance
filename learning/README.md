@@ -1,6 +1,6 @@
 # From a lost qubit to a capacity theorem
 
-Use the [30 milestones](milestones.md) as a map. The common source is Mark M. Wilde, [*From Classical to Quantum Shannon Theory*, arXiv:1106.1445v8](https://arxiv.org/abs/1106.1445v8), revised 14 July 2019. Page links below target that draft. It supplies the channel, the entropy language and the baseline. The joint report and record theorem is developed in this repository.
+Use the [30 milestones](milestones.md) as a map. The independent-erasure route follows Mark M. Wilde, [*From Classical to Quantum Shannon Theory*, arXiv:1106.1445v8](https://arxiv.org/abs/1106.1445v8), revised 14 July 2019. Page links below target that draft. It supplies the channel, the entropy language and the baseline. The joint report and record theorem is developed in this repository.
 
 ## 1 · Read the two outputs together
 
@@ -27,5 +27,11 @@ To go beyond that strategy, keep paths coherent. Use [§5.1, p. 184](https://arx
 ## 4 · Go from one pair to many
 
 **M27–M30.** With two pairs and one loss in each, four paths times four surviving data basis states give sixteen receiver dimensions. Counting dimensions alone might suggest four perfect logical qubits. Try the [single-pair kernel](../science/pairs.md#a-single-obstruction) before making that inference. Then follow the many-pair proof. Its code accepts small errors and measures only whether a path belongs to a good set, preserving superpositions inside it.
+
+## 5 · Keep the output of a decoder
+
+**M19, M24 and M30.** The common source for the [Fano application](../science/fano.md) is Michael A. Nielsen and Isaac L. Chuang, Quantum Computation and Quantum Information, 10th Anniversary Edition (Cambridge University Press, 2010). Use the [publisher’s contents](https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf) for §§1.3.6–7 on Bell states and teleportation, §§10.4–5 on CSS codes, §11.4 on strong subadditivity and §12.4.2 on data processing.
+
+Pick line 1, 2, 3 and outside point 4, using binary labels. On the receiver side XOR the three bits to extract the logical bit. On the helper side XOR the bit at 4 into those at 5 and 6. Track the two shared sums over the eight equal amplitudes. Measuring them in the computational basis would leave shared random bits. Preserving their amplitudes gives two Bell pairs. Compare the cost of using those pairs to teleport data with sending phase labels for the cubing code. Finally apply data processing with a single classical register holding the report. Its entropy budget limits even joint measurements.
 
 [Run the finite checks](../verification/README.md) · [Return to the results](../README.md)
