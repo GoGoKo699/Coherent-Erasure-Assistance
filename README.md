@@ -24,18 +24,22 @@ Here $`p=1-u`$ is the loss probability and $`R`$ is the number of report bits pe
 
 With **pair counts** and sufficient report slack, the [finite block theorem](science/pairs.md) determines the payload at fixed error to within a bounded number of qubits. Twice the number of pairs with a survivor sets the cutoff. A single partly lost pair still cannot transmit two arbitrary qubits perfectly.
 
+## What if losses follow a Fano line?
+
+With three of seven sites delivered along a random line, a helper can use eight report bits across eight blocks to transmit **14 logical qubits exactly**. Coherent Steane decoding produces the Bell pairs needed to teleport four lost qubits. The [protocol and time-sharing comparison](science/fano.md) use the line geometry of [Correlated Erasure Capacity](https://github.com/GoGoKo699/Correlated-Erasure-Capacity). Its [entropy bounds](https://github.com/GoGoKo699/Correlated-Erasure-Capacity/blob/main/science/fano-assistance.md) put the unrestricted rate between 7/4 and 9/5 qubits per block and prove 7/4 optimal for CSS subspace codes. Both labs know all positions in this separate correlated model.
+
 ## Read and reproduce
 
 - [Scientific account](science/README.md) covers the model, both proofs and limitations.
 - [Related work](references/README.md) identifies the inherited capacity and state merging results.
 - [Study guide](learning/README.md) connects Wilde's textbook to the [30 milestones](learning/milestones.md).
-- [Verification](verification/README.md) explains the six finite checks. Run them with Python 3.10 or newer and the standard library.
+- [Verification](verification/README.md) explains the finite checks. Run them with Python 3.10 or newer and the standard library.
 
 ```sh
 python3 -B -m unittest discover -s verification -v
 ```
 
-The model requires coherent access to the routed outputs before the stated logging operation. Deleting a classical file after irreversible position detection cannot restore the coherence. The general collective measurement has no claimed efficient circuit implementation.
+The independent-erasure model requires coherent access to the routed outputs before the stated logging operation. Deleting a classical file after irreversible position detection cannot restore the coherence. The general collective measurement has no claimed efficient circuit implementation.
 
 ## Purpose and contact
 

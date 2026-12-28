@@ -82,7 +82,7 @@ From M04 and M10, follow a basis index through the [binary embedding](../science
 
 ### M19 · What does the helper have to say?
 
-From M18, propagate a complementary-basis outcome through the erased rows. Explain why a [short phase label](../science/coding.md#reaching-the-surviving-fraction) can replace a longer raw outcome.
+From M18, propagate a complementary-basis outcome through the erased rows. Explain why a [short phase label](../science/coding.md#reaching-the-surviving-fraction) can replace a longer raw outcome. For the [Fano benchmark](../science/fano.md#a-three-block-benchmark), check why four lost sites require only three bits.
 
 ### M20 · Which rates are possible after full logging?
 
@@ -102,7 +102,7 @@ From M02, M18 and M22, trace out the opposite flags and the reference. Derive th
 
 ### M24 · How does a joint measurement move quantum data?
 
-From M06 and M23, identify the reference, sender and receiver in the [one-shot merging estimate](../references/README.md#merging). Explain how decoupling allows the receiver to reconstruct the state.
+From M06 and M23, identify the reference, sender and receiver in the [one-shot merging estimate](../references/README.md#merging). Explain how decoupling allows the receiver to reconstruct the state. Compare this with [four explicit teleports](../science/fano.md#an-exact-eight-block-protocol) and identify the source of each Bell pair.
 
 ### M25 · How can every cell use one alphabet?
 
@@ -126,4 +126,4 @@ From M23–M25 and M28, follow the [finite block encoder](../science/pairs.md#a-
 
 ### M30 · What survives at finite error?
 
-From M26 and M29, combine the two [binomial bounds](../science/pairs.md#keeping-the-fluctuations). Derive the factor of two in the variance, interpret the bounded remainder and identify why the result leaves the critical report budget open.
+From M26 and M29, combine the two [binomial bounds](../science/pairs.md#keeping-the-fluctuations). Derive the factor of two in the variance, interpret the bounded remainder and identify why the result leaves the critical report budget open. Finally use M19 and M24 to separate the roles of mask coherence and coding in the [logged Fano channel](../science/fano.md). Explain why exact recovery at 7/4 and a general ceiling of 9/5 leave different questions for CSS and arbitrary encoders.
